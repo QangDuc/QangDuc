@@ -9,8 +9,6 @@
 
 💻 I'm passionate about building **web applications**, designing scalable software systems, and applying software engineering principles to solve real-world problems.
 
-🚀 Currently seeking opportunities as a **Web Developer Intern** to improve my skills, gain practical experience, and contribute to professional software projects.
-
 ---
 
 ## 🛠️ Technical Skills
