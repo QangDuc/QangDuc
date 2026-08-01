@@ -1,8 +1,5 @@
 # Hi there, I'm Quang Duc 👋
 
-<p align="center">
-  <b>Information Technology Student | Full-stack Developer | AI Enthusiast</b>
-</p>
 
 ---
 
