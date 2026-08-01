@@ -18,7 +18,6 @@
 * C#
 * ASP.NET MVC / ASP.NET Core
 * Entity Framework / Entity Framework Core
-* RESTful API
 * Object-Oriented Programming (OOP)
 
 ### Frontend Development
